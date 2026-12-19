@@ -1,5 +1,9 @@
 # Does Schmidt rank two help?
 
+**Proposed answer: no.** After posting [#3373](https://github.com/OpenRSI-Foundation/physics-commons/issues/3373), we found that the exponent stays $16G/\pi$ for every input rank cap $o(m^2)$. See [the proof](minors/proof.pdf), [guide](minors/README.md) and [audit](minors/verification.md). Together with the growing-rank construction below this fixes the necessary order for any strictly better rate below $2\pi$.
+
+## Original proposal and surrounding results
+
 **Xinglang Zhang** (Independent Researcher) and **Zhiqing Cui** (HKUST), proposers, equal contributions (50% each): supervision and computing resources.
 
 [22-page paper](proof.pdf) · [Question](question.md) · [Theorems for review](theorem.md) · [Audit](audit.md) · [Output](check_output.txt) · [Research record](log.md) · [Selected timed technical excerpts](trace.jsonl)

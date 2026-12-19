@@ -1,0 +1,25 @@
+# Audit of the converse
+
+This is a proof about all unit $L^2$ inputs at the stated rank scale. Finite matrix calculations alone would not suffice.
+
+## Localization and the order of parameters
+
+- Each cell restriction uses independent row and column projections. Deleting the cross cells globally might raise the rank without bound. The construction instead restricts to one residue and one offset, then compares the block diagonal to the original restricted matrix, *before* taking a separate Schmidt truncation in that group. The number of groups $(2N+3)(2N+4)$ depends on the desired contrast in (3), not on the growing rank or threshold.
+- In a group the retained singular terms can be chosen block by block even in ties. A nonzero singular value of a compact operator has finite multiplicity. Since the total squared error is the sum of the discarded squared singular values, one group costs at most one copy of the original probability bound. Zero padding is unnecessary if a group has smaller rank.
+- Translation of both frequency coordinates by the same amount changes neither $p-q$ nor the absolute value of the inverse transform. At most $O_N(rc^2)$ small squares suffice; selecting the most massive one costs at worst a polynomial because $r=o(c)$. The Gaussian is bounded below there by $\exp(-O(\alpha/c))$.
+- With transform frequency $2c$, the mass-one density $(c/(\pi\alpha))e^{-c|x|^2/\alpha}$ in two real dimensions transforms, in convolution-multiplier units, to $e^{-\alpha c|p|^2}$. Its mass at Euclidean distance at least $d$ is $e^{-cd^2/\alpha}$, and its $L^2$ norm there is $\sqrt{c/(2\pi\alpha)}e^{-cd^2/\alpha}$. The separation functional has gradient length $\sqrt2$, so the relevant $d$ is $(a_0-1)/\sqrt2$. Both estimates use this same distance, not a single coordinate distance.
+- Fix the target gain, then $N,a$, then $\alpha$. For a desired tolerance choose $K$ large after $\alpha$. For example, after squaring the complex pointwise estimate we pay $8b|l|+2|l|^2/\alpha$. If $K\ge8/\alpha$ this is at most $K|l|^2/2+64b^2/K$. The remaining weight pays for integration and the tail outside a fixed ball. There is no factor proportional to the largest frequency location.
+
+## The mixed derivative and maximum principle
+
+Use coordinates with the inner product linear on the right. In the minor the first dual frame is antiholomorphic in the increment and the second is holomorphic. The term from pairing the two moving frames is as important as the term from translating the two factors of the kernel. For a separate check, after multiplying the minor on the left by $S^{-1}$, the expansion of $\operatorname{tr}\log(1+Z)$ subtracts the trace of the product of the two first derivatives by the $-Z^2/2$ term. It cancels exactly the leading translated block in (11). Each Gram normalization subtracts half of its trace, leaving half of $X+Y$. Terms quadratic in only $t$ or only $\bar t$ are immaterial.
+
+No multiplication of unbounded operators on arbitrary vectors is required. Each individual factor of the kernel has compact Fourier support by p. 3 and the localizations. It and its translates have at most exponential growth in imaginary directions, as do their derivatives. They and their products with the coordinate belong to the weighted Hilbert spaces. The commutator cost uses the full adjoint norm; the off-space contribution is only bounded above by the full complement. A truncation of the Fock space at a last monomial would not satisfy the full commutator identity there.
+
+A lower support touching the product at a weighted maximum lies below that maximum, so the necessary sign is nonpositive Laplacian. The curvature cost is $\tau k Kc$, compared with $kc\beta/2$. The same $k$ is present in both terms. A large product maximum therefore forces the next ratio to be bounded **below**. At $k=R$ that is impossible. Recursing on ratios avoids an extra logarithm of rank. With each fixed choice of constants the penalty in (13) tends to zero because $R/c\to0$. The estimates are not asserted to be uniform as the target gain tends to zero.
+
+## Normalization of the final exponent
+
+In the conjugate translation step the imaginary displacement is $y$ in each variable. In the last holomorphic strip it is $y/2$. This converts $2b$ to $b$. The first moment of the strip density at half-width $a$ is $8aG/\pi^2$. An exponent for the norm per $c$ must be multiplied by $2\pi$ for a probability per $m^2$. This gives $16G/\pi$. Independently the matching construction has paired amplitude exponent $8G/\pi$ per $\lfloor m^2\rfloor$, doubled by the squared modulus. No rank-dependent prefactor for the matching construction is needed because the input rank is one. See the [earlier continuous Fourier checks](https://github.com/DelicateNorman/chern-flatness-rate/blob/6586ae98a08d26022b16b94c369c04852578feeb/cosine/checks.md).
+
+The existence proof for the upper order of rank in (21) is cited separately. Neither the optimal coefficient at quadratic rank nor a uniform estimate on the ratio of fixed-rank infima is claimed.

@@ -1,0 +1,12 @@
+blocks.py
+48 inputs, 5496 block groups; bad-spacing control detected
+
+variation.py
+30 mixed derivatives, worst normalized residual 2.71697e-36
+detect omitted first and second cross terms 24 24
+six sign controls, including negative curvature and gap equality
+
+strip_check.py
+strip center per half-width 0.74245374542154 0.74245374542154 0.74245374542154 0.74245374542154
+two-level mixed derivative -t/(t + 1)
+72 exact recurrence and endpoint cases
