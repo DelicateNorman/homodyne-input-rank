@@ -1,0 +1,13 @@
+minors.py
+complex box: Re I'' < -1, |I'| < 2; real control positive
+5906 strict complex margins and reversed real margins
+18 exact translated minors with 18 added-degree controls
+
+pulse_check.py
+c, degree 6 3 : six overlaps and six wrong-sign rejections
+c, degree 13 5 : six overlaps and six wrong-sign rejections
+c, degree 25 7 : six overlaps and six wrong-sign rejections
+c, degree 49 9 : six overlaps and six wrong-sign rejections
+
+boxes.py
+60 rational averages and 60 missing-multiplicity controls
